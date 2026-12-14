@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thornbanner Tactics — a turn-based tactics campaign</title>
+<meta name="description" content="Lead five heroes across three grid battlefields. Move, strike, counter, level up — and bring down Warlord Vex.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b2430'/%3E%3Cpath d='M10 4v24' stroke='%23e8dcc0' stroke-width='3'/%3E%3Cpath d='M10 5h14l-4 5 4 5H10z' fill='%23c94f4f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <svg class="brand-flag" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3v26" stroke="#e8dcc0" stroke-width="3" stroke-linecap="round"/><path d="M9 4h16l-5 5.5L25 15H9z" fill="#c94f4f"/><path d="M13 7l3 2.5-3 2.5z" fill="#f2e3c6"/></svg>
+      <div>
+        <h1>Thornbanner Tactics</h1>
+        <p id="map-name">Map 1 · Ember Ford</p>
+      </div>
+    </div>
+    <div id="objective" title="Win condition"></div>
+    <div class="top-right">
+      <div id="turn-box"><span id="phase-label">Your turn</span><strong id="turn-label">Turn 1 / 12</strong></div>
+      <button id="btn-danger" class="chip-btn" title="Show enemy threat range (D)">Danger zone</button>
+      <button id="btn-sound" class="chip-btn" title="Mute / unmute (M)">Sound on</button>
+      <button id="btn-help" class="chip-btn" title="How to play (H)">Help</button>
+    </div>
+  </header>
+
+  <div id="order-bar" aria-label="Turn order">
+    <span class="order-title">Turn<br>order</span>
+    <div id="order-strip"></div>
+    <div id="army-counts"></div>
+  </div>
+
+  <main id="layout">
+    <section id="board-wrap">
+      <div id="board" role="grid" aria-label="Battlefield grid"></div>
+      <div id="phase-banner" hidden></div>
+      <div id="overlay" hidden></div>
+    </section>
+
+    <aside id="sidebar">
+      <div id="unit-card"></div>
+      <div id="forecast" hidden></div>
+      <div id="actions"></div>
+      <button id="btn-end" title="End your turn (E)">End turn ▸</button>
+      <div id="log" aria-live="polite"></div>
+      <p id="hint">Click a hero to see blue move tiles and red attack range. Click a red-marked enemy for the battle forecast, click again to strike. Keys: Tab next hero · E end turn · D danger · Esc cancel.</p>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
