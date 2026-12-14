@@ -1,0 +1,6 @@
+[
+  { "name": "1-battlefield.jpg", "query": "?shot=battlefield&seed=7" },
+  { "name": "2-forecast.jpg", "query": "?shot=forecast&seed=7" },
+  { "name": "3-enemy-turn.jpg", "query": "?shot=enemy&seed=7" },
+  { "name": "4-victory.jpg", "query": "?shot=victory&seed=7" }
+]
